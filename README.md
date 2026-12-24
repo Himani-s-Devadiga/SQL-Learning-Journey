@@ -7,7 +7,7 @@ This repository documents my journey of learning and practicing **SQL for Data S
 ---
 ## 📌 Current Focus
 
-Currently progressing in Basics in SQL(Day-1)
+Currently progressing in Basics in SQL(Day-2)
 
 ---
 
